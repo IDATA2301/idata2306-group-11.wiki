@@ -1,3 +1,5 @@
+# RoamRoute - Backend
+
 RoamRoute is a student project for IDATA2306 (Group 11) at NTNU. This is the Spring Boot REST API backend for a full-stack trip-booking application that lets users browse, filter, and book trip packages combining destinations, flights, and hotels.
 
 ## Repositories
